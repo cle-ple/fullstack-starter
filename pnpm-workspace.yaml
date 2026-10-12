@@ -1,0 +1,23 @@
+packages:
+  - apps/*
+  - packages/*
+
+catalog:
+  "@eslint/js": ^10.0.1
+  "@tsconfig/node-ts": ^23.6.4
+  "@tsconfig/node24": ^24.0.5
+  "@tsconfig/strictest": ^2.0.8
+  "@types/node": ^24.19.2
+  "@types/pg": ^8.23.1
+  eslint: ^10.12.0
+  eslint-config-prettier: ^10.1.8
+  pg: ^8.23.1
+  typescript: ~6.0.3
+  typescript-eslint: ^8.71.1
+  vitest: ^5.0.3
+  zod: ^4.6.5
+
+allowBuilds:
+  esbuild: true
+  sharp: false
+  lefthook: true

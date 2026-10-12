@@ -1,0 +1,28 @@
+{
+  "name": "@app/root",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @app/contracts build && pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm --filter @app/contracts build && pnpm -r test",
+    "test:e2e": "pnpm --filter @app/contracts build && pnpm -r test:e2e",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm -r build && pnpm -r check && pnpm format:check"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.2.3",
+    "@commitlint/config-conventional": "^21.2.3",
+    "@commitlint/types": "^21.2.3",
+    "eslint": "catalog:",
+    "lefthook": "^2.2.1",
+    "prettier": "^3.9.10",
+    "prettier-plugin-tailwindcss": "^0.8.1"
+  }
+}
